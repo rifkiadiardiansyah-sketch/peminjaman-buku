@@ -1,0 +1,86 @@
+# Laravel Framework
+/vendor
+/node_modules
+/public/build
+/public/hot
+/public/storage
+Homestead.json
+Homestead.yaml
+.env
+.env.backup
+.env.production
+.env.*.php
+auth.json
+
+# IDE & Editor
+/.vscode
+/.idea
+/.fleet
+/.zed
+/.nova
+.phpactor.json
+
+# Testing & Cache
+.phpunit.result.cache
+/.phpunit.cache
+/bootstrap/cache/*
+!/bootstrap/cache/.gitkeep
+
+# Storage
+/storage/*.key
+/storage/framework/cache/*
+!/storage/framework/cache/.gitkeep
+/storage/framework/sessions/*
+!/storage/framework/sessions/.gitkeep
+/storage/framework/views/*
+!/storage/framework/views/.gitkeep
+/storage/logs/*
+!/storage/logs/.gitkeep
+/storage/pail
+/storage/app/private/*
+!/storage/app/private/.gitkeep
+
+# OS Files
+.DS_Store
+Thumbs.db
+*.log
+.env.local
+
+# Composer Lock (optional - uncomment if you want to commit it)
+# /composer.lock
+
+# NPM Lock (optional - uncomment if you want to commit it)
+# /package-lock.json
+
+# Database dumps
+*.sql
+*.dump
+
+# IDE Workspace settings
+.vscode/settings.json
+.idea/workspace.xml
+.idea/tasks.xml
+
+# Local configuration
+.editorconfig.local
+config/database.local.php
+
+# Temporary files
+*.tmp
+*.bak
+~$*
+*.swp
+*.swo
+*~
+
+# Build files
+/build
+/dist
+
+# Docker
+docker-compose.override.yml
+
+# Test coverage
+/coverage
+.coverage
+*.coverage
